@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/sabzgin.ir.ico",
     "slug": "page-storefront",
     "status": "up",
-    "uptime": "99.59%",
+    "uptime": "99.60%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.59%",
-    "time": 2013,
-    "timeDay": 2823,
-    "timeWeek": 2264,
-    "timeMonth": 2179,
-    "timeYear": 2013,
+    "uptimeYear": "99.60%",
+    "time": 2010,
+    "timeDay": 1640,
+    "timeWeek": 2163,
+    "timeMonth": 2155,
+    "timeYear": 2010,
     "dailyMinutesDown": {
       "2026-09-04": 404,
       "2026-10-20": 162
@@ -31,11 +31,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.60%",
-    "time": 924,
-    "timeDay": 1224,
-    "timeWeek": 900,
-    "timeMonth": 978,
-    "timeYear": 924,
+    "time": 923,
+    "timeDay": 776,
+    "timeWeek": 831,
+    "timeMonth": 966,
+    "timeYear": 923,
     "dailyMinutesDown": {
       "2026-09-04": 395,
       "2026-10-20": 161
@@ -52,11 +52,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.80%",
-    "time": 1000,
-    "timeDay": 1091,
-    "timeWeek": 1122,
-    "timeMonth": 1101,
-    "timeYear": 1000,
+    "time": 997,
+    "timeDay": 720,
+    "timeWeek": 1044,
+    "timeMonth": 1082,
+    "timeYear": 997,
     "dailyMinutesDown": {
       "2026-09-04": 282
     }
@@ -72,11 +72,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.80%",
-    "time": 974,
-    "timeDay": 971,
-    "timeWeek": 1065,
-    "timeMonth": 1060,
-    "timeYear": 974,
+    "time": 975,
+    "timeDay": 992,
+    "timeWeek": 1032,
+    "timeMonth": 1066,
+    "timeYear": 975,
     "dailyMinutesDown": {
       "2026-09-04": 282
     }
@@ -92,11 +92,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.80%",
-    "time": 779,
-    "timeDay": 817,
-    "timeWeek": 865,
-    "timeMonth": 865,
-    "timeYear": 779,
+    "time": 777,
+    "timeDay": 607,
+    "timeWeek": 818,
+    "timeMonth": 860,
+    "timeYear": 777,
     "dailyMinutesDown": {
       "2026-09-04": 282
     }
@@ -112,11 +112,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 753,
-    "timeDay": 1232,
-    "timeWeek": 957,
-    "timeMonth": 905,
-    "timeYear": 753,
+    "time": 751,
+    "timeDay": 519,
+    "timeWeek": 903,
+    "timeMonth": 885,
+    "timeYear": 751,
     "dailyMinutesDown": {}
   }
 ]
