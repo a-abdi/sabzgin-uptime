@@ -4,20 +4,21 @@
     "url": "https://sabzgin.ir/",
     "icon": "https://icons.duckduckgo.com/ip3/sabzgin.ir.ico",
     "slug": "page-storefront",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.61%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.61%",
-    "time": 2042,
-    "timeDay": 2710,
-    "timeWeek": 2612,
-    "timeMonth": 2256,
-    "timeYear": 2042,
+    "time": 2195,
+    "timeDay": 10642,
+    "timeWeek": 4934,
+    "timeMonth": 2812,
+    "timeYear": 2195,
     "dailyMinutesDown": {
       "2026-09-04": 404,
-      "2026-10-20": 162
+      "2026-10-20": 162,
+      "2026-12-04": 3
     }
   },
   {
@@ -33,8 +34,8 @@
     "uptimeYear": "99.62%",
     "time": 934,
     "timeDay": 1136,
-    "timeWeek": 1101,
-    "timeMonth": 1010,
+    "timeWeek": 1145,
+    "timeMonth": 1001,
     "timeYear": 934,
     "dailyMinutesDown": {
       "2026-09-04": 395,
@@ -46,19 +47,20 @@
     "url": "https://admin.sabzgin.ir/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/admin.sabzgin.ir.ico",
     "slug": "page-admin-panel-process",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.81%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.81%",
-    "time": 998,
-    "timeDay": 931,
-    "timeWeek": 1031,
-    "timeMonth": 1087,
-    "timeYear": 998,
+    "time": 1128,
+    "timeDay": 7878,
+    "timeWeek": 2961,
+    "timeMonth": 1549,
+    "timeYear": 1128,
     "dailyMinutesDown": {
-      "2026-09-04": 282
+      "2026-09-04": 282,
+      "2026-12-04": 2
     }
   },
   {
@@ -74,8 +76,8 @@
     "uptimeYear": "99.81%",
     "time": 988,
     "timeDay": 1100,
-    "timeWeek": 1209,
-    "timeMonth": 1109,
+    "timeWeek": 1212,
+    "timeMonth": 1113,
     "timeYear": 988,
     "dailyMinutesDown": {
       "2026-09-04": 282
@@ -94,8 +96,8 @@
     "uptimeYear": "99.81%",
     "time": 791,
     "timeDay": 1144,
-    "timeWeek": 971,
-    "timeMonth": 899,
+    "timeWeek": 994,
+    "timeMonth": 905,
     "timeYear": 791,
     "dailyMinutesDown": {
       "2026-09-04": 282
@@ -114,8 +116,8 @@
     "uptimeYear": "100.00%",
     "time": 762,
     "timeDay": 829,
-    "timeWeek": 1015,
-    "timeMonth": 911,
+    "timeWeek": 982,
+    "timeMonth": 899,
     "timeYear": 762,
     "dailyMinutesDown": {}
   }
