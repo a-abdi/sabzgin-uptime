@@ -1,7 +1,7 @@
 url: https://sabzgin.ir/healthz
-status: degraded
+status: up
 code: 200
-responseTime: 28083
-lastUpdated: 2026-12-05T04:01:59.547Z
+responseTime: 1042
+lastUpdated: 2026-12-05T08:01:19.888Z
 startTime: 2026-08-24T02:40:57.670Z
 generator: Upptime <https://github.com/upptime/upptime>
