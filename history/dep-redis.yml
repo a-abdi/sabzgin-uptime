@@ -1,7 +1,7 @@
 url: https://api.sabzgin.ir/health/ready/redis
 status: up
 code: 200
-responseTime: 858
-lastUpdated: 2026-12-25T02:51:16.871Z
+responseTime: 872
+lastUpdated: 2026-12-26T02:42:08.854Z
 startTime: 2026-08-24T02:41:02.896Z
 generator: Upptime <https://github.com/upptime/upptime>
