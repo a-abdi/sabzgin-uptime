@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/sabzgin.ir.ico",
     "slug": "page-storefront",
     "status": "down",
-    "uptime": "98.67%",
-    "uptimeDay": "98.30%",
-    "uptimeWeek": "99.76%",
-    "uptimeMonth": "95.56%",
-    "uptimeYear": "98.67%",
+    "uptime": "98.54%",
+    "uptimeDay": "81.41%",
+    "uptimeWeek": "97.34%",
+    "uptimeMonth": "95.01%",
+    "uptimeYear": "98.54%",
     "time": 2600,
-    "timeDay": 2444,
-    "timeWeek": 2450,
+    "timeDay": 0,
+    "timeWeek": 2547,
     "timeMonth": 4433,
     "timeYear": 2600,
     "dailyMinutesDown": {
@@ -20,7 +20,7 @@
       "2026-10-20": 162,
       "2026-12-05": 1019,
       "2026-12-04": 900,
-      "2027-01-02": 25
+      "2027-01-02": 268
     }
   },
   {
@@ -29,20 +29,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/sabzgin.ir.ico",
     "slug": "page-storefront-process",
     "status": "down",
-    "uptime": "99.70%",
-    "uptimeDay": "98.63%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.70%",
+    "uptime": "99.57%",
+    "uptimeDay": "81.74%",
+    "uptimeWeek": "97.39%",
+    "uptimeMonth": "99.40%",
+    "uptimeYear": "99.57%",
     "time": 1147,
-    "timeDay": 1249,
-    "timeWeek": 1056,
+    "timeDay": 0,
+    "timeWeek": 1086,
     "timeMonth": 1898,
     "timeYear": 1147,
     "dailyMinutesDown": {
       "2026-09-04": 395,
       "2026-10-20": 161,
-      "2027-01-02": 20
+      "2027-01-02": 263
     }
   },
   {
@@ -51,19 +51,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.sabzgin.ir.ico",
     "slug": "page-admin-panel-process",
     "status": "down",
-    "uptime": "77.97%",
+    "uptime": "77.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "5.84%",
-    "uptimeYear": "77.97%",
+    "uptimeMonth": "5.28%",
+    "uptimeYear": "77.87%",
     "time": 1269,
-    "timeDay": 2250,
-    "timeWeek": 1291,
+    "timeDay": 0,
+    "timeWeek": 1359,
     "timeMonth": 2129,
     "timeYear": 1269,
     "dailyMinutesDown": {
       "2026-09-04": 282,
-      "2027-01-02": 28,
+      "2027-01-02": 271,
       "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
@@ -101,19 +101,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.sabzgin.ir.ico",
     "slug": "api-api-process",
     "status": "down",
-    "uptime": "99.84%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.84%",
+    "uptime": "99.72%",
+    "uptimeDay": "82.42%",
+    "uptimeWeek": "97.49%",
+    "uptimeMonth": "99.42%",
+    "uptimeYear": "99.72%",
     "time": 990,
-    "timeDay": 1984,
-    "timeWeek": 1134,
+    "timeDay": 0,
+    "timeWeek": 1157,
     "timeMonth": 1036,
     "timeYear": 990,
     "dailyMinutesDown": {
       "2026-09-04": 282,
-      "2027-01-02": 10
+      "2027-01-02": 253
     }
   },
   {
@@ -122,19 +122,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.sabzgin.ir.ico",
     "slug": "dep-postgres",
     "status": "down",
-    "uptime": "99.85%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.85%",
+    "uptime": "99.72%",
+    "uptimeDay": "82.76%",
+    "uptimeWeek": "97.54%",
+    "uptimeMonth": "99.43%",
+    "uptimeYear": "99.72%",
     "time": 833,
-    "timeDay": 946,
-    "timeWeek": 1092,
+    "timeDay": 0,
+    "timeWeek": 1111,
     "timeMonth": 1012,
     "timeYear": 833,
     "dailyMinutesDown": {
       "2026-09-04": 282,
-      "2027-01-02": 5
+      "2027-01-02": 248
     }
   },
   {
@@ -143,18 +143,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.sabzgin.ir.ico",
     "slug": "dep-redis",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.87%",
+    "uptimeDay": "83.10%",
+    "uptimeWeek": "97.59%",
+    "uptimeMonth": "99.44%",
+    "uptimeYear": "99.87%",
     "time": 844,
-    "timeDay": 997,
-    "timeWeek": 959,
+    "timeDay": 0,
+    "timeWeek": 974,
     "timeMonth": 1143,
     "timeYear": 844,
     "dailyMinutesDown": {
-      "2027-01-02": 0
+      "2027-01-02": 243
     }
   }
 ]
